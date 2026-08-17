@@ -21,7 +21,7 @@ interface Edition {
 interface Story {
   id: string;
   title: string;
-  subtitle?: string;
+  subtitle?: string | null;
   category: string;
   editions: Edition[];
 }
@@ -188,7 +188,7 @@ function CatalogueInner({ initialStories }: { initialStories: Story[] }) {
                     key={story.id}
                     id={story.id}
                     title={story.title}
-                    subtitle={story.subtitle}
+                    subtitle={story.subtitle || undefined}
                     coverImage={getPrimaryImage(story.id)}
                     editions={story.editions}
                     priceDisplay={getPriceDisplay(story.editions)}

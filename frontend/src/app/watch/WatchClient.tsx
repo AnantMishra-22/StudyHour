@@ -9,6 +9,7 @@ import { Section } from "@/components/ui/Section";
 import { Typography } from "@/components/ui/Typography";
 import { Eyebrow } from "@/components/storyhour/Editorial";
 import { Play, X, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/Button";
 
 type MediaType = "all" | "audiobook" | "performance";
 

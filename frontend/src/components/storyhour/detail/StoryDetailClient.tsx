@@ -40,6 +40,7 @@ interface Trailer {
   title: string;
   languageCode: string;
   thumbnailUrl: string;
+  embedUrl?: string;
 }
 
 interface Performance {
