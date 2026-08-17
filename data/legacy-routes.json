@@ -1,0 +1,191 @@
+[
+  {
+    "sourceUrl": "https://storyhour.co.uk/product/everest-series/",
+    "sourcePath": "/product/everest-series/",
+    "recommendedTarget": "/stories/ramayana/english",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/product/kilimanjaro-set/",
+    "sourcePath": "/product/kilimanjaro-set/",
+    "recommendedTarget": "/stories/ramayana/hindi",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/product/rockies-line/",
+    "sourcePath": "/product/rockies-line/",
+    "recommendedTarget": "/stories/ramayana/telugu",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/product/himalaya-range/",
+    "sourcePath": "/product/himalaya-range/",
+    "recommendedTarget": "/stories/indian-independence/english",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/product/alps-edition/",
+    "sourcePath": "/product/alps-edition/",
+    "recommendedTarget": "/stories/indian-independence/hindi",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/product/taathamma-kathalu-telugu-audiobook/",
+    "sourcePath": "/product/taathamma-kathalu-telugu-audiobook/",
+    "recommendedTarget": "/stories/taathamma-kathalu",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/product/ramayana-an-ancient-indian-epic-puppet-show/",
+    "sourcePath": "/product/ramayana-an-ancient-indian-epic-puppet-show/",
+    "recommendedTarget": "/performances/ramayana-puppet-show",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/building-a-loyal-blog-audience-strategies-for-engagement-and-growth/",
+    "sourcePath": "/building-a-loyal-blog-audience-strategies-for-engagement-and-growth/",
+    "recommendedTarget": null,
+    "httpStatus": "410",
+    "classification": "legacy-template",
+    "action": "remove-or-410",
+    "note": "WordPress/theme demo content. No StoryHour-specific material. Do not migrate."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/crafting-the-perfect-blog-structure-a-guide-for-effective-blogging/",
+    "sourcePath": "/crafting-the-perfect-blog-structure-a-guide-for-effective-blogging/",
+    "recommendedTarget": null,
+    "httpStatus": "410",
+    "classification": "legacy-template",
+    "action": "remove-or-410",
+    "note": "WordPress/theme demo content. No StoryHour-specific material. Do not migrate."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/effective-blog-promotion-strategies-to-increase-your-reach/",
+    "sourcePath": "/effective-blog-promotion-strategies-to-increase-your-reach/",
+    "recommendedTarget": null,
+    "httpStatus": "410",
+    "classification": "legacy-template",
+    "action": "remove-or-410",
+    "note": "WordPress/theme demo content. No StoryHour-specific material. Do not migrate."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/maximizing-your-blogs-reach-seo-tips-for-bloggers/",
+    "sourcePath": "/maximizing-your-blogs-reach-seo-tips-for-bloggers/",
+    "recommendedTarget": null,
+    "httpStatus": "410",
+    "classification": "legacy-template",
+    "action": "remove-or-410",
+    "note": "WordPress/theme demo content. No StoryHour-specific material. Do not migrate."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/never-run-out-of-ideas-top-tips-for-generating-fresh-blog-topics/",
+    "sourcePath": "/never-run-out-of-ideas-top-tips-for-generating-fresh-blog-topics/",
+    "recommendedTarget": null,
+    "httpStatus": "410",
+    "classification": "legacy-template",
+    "action": "remove-or-410",
+    "note": "WordPress/theme demo content. No StoryHour-specific material. Do not migrate."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/the-essentials-of-blogging-tips-and-strategies-for-success/",
+    "sourcePath": "/the-essentials-of-blogging-tips-and-strategies-for-success/",
+    "recommendedTarget": null,
+    "httpStatus": "410",
+    "classification": "legacy-template",
+    "action": "remove-or-410",
+    "note": "WordPress/theme demo content. No StoryHour-specific material. Do not migrate."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/hello-world/",
+    "sourcePath": "/hello-world/",
+    "recommendedTarget": null,
+    "httpStatus": "410",
+    "classification": "legacy-template",
+    "action": "remove-or-410",
+    "note": "WordPress/theme demo content. No StoryHour-specific material. Do not migrate."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/cart/",
+    "sourcePath": "/cart/",
+    "recommendedTarget": null,
+    "httpStatus": null,
+    "classification": "commerce-system",
+    "action": "redesign-separately",
+    "note": "Commerce system. New architecture to be designed separately."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/checkout/",
+    "sourcePath": "/checkout/",
+    "recommendedTarget": null,
+    "httpStatus": null,
+    "classification": "commerce-system",
+    "action": "redesign-separately",
+    "note": "Commerce system. New architecture to be designed separately."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/my-account/",
+    "sourcePath": "/my-account/",
+    "recommendedTarget": null,
+    "httpStatus": null,
+    "classification": "commerce-system",
+    "action": "redesign-separately",
+    "note": "Commerce system. New architecture to be designed separately."
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/about/",
+    "sourcePath": "/about/",
+    "recommendedTarget": "/about",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect-if-changed",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/contact/",
+    "sourcePath": "/contact/",
+    "recommendedTarget": "/contact",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect-if-changed",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/trailers/",
+    "sourcePath": "/trailers/",
+    "recommendedTarget": "/trailers",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect-if-changed",
+    "note": null
+  },
+  {
+    "sourceUrl": "https://storyhour.co.uk/shop/",
+    "sourcePath": "/shop/",
+    "recommendedTarget": "/shop",
+    "httpStatus": "301",
+    "classification": "core-content",
+    "action": "redirect-if-changed",
+    "note": null
+  }
+]

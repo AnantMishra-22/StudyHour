@@ -1,0 +1,609 @@
+[
+  {
+    "id": "brand-logo-primary",
+    "path": "source-archive/brand/tp-logo.png",
+    "category": "brand",
+    "width": 1600,
+    "height": 1000,
+    "aspectRatio": 1.6,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "header-logo",
+      "site-branding"
+    ],
+    "notes": "Primary StoryHour circular logo. Highest resolution public version (500x500)."
+  },
+  {
+    "id": "brand-logo-wordmark",
+    "path": "source-archive/brand/story-hour-logo-1.png",
+    "category": "brand",
+    "width": 1600,
+    "height": 1000,
+    "aspectRatio": 1.6,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "footer-logo",
+      "brand-watermark"
+    ],
+    "notes": "StoryHour full wordmark logo banner (1920x1200). Note: story-hour-logo.png is an exact duplicate binary."
+  },
+  {
+    "id": "brand-icon-tp",
+    "path": "source-archive/brand/cropped-tp-logo.png",
+    "category": "brand",
+    "width": 512,
+    "height": 512,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "favicon",
+      "app-icon"
+    ],
+    "notes": "512x512 square crop of primary logo."
+  },
+  {
+    "id": "brand-icon-wordmark",
+    "path": "source-archive/brand/cropped-story-hour-logo.png",
+    "category": "brand",
+    "width": 1600,
+    "height": 1000,
+    "aspectRatio": 1.6,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "alternate-favicon",
+      "social-avatar"
+    ],
+    "notes": "512x512 square crop of StoryHour wordmark."
+  },
+  {
+    "id": "cover-ramayana-english",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.53.jpeg",
+    "category": "story-cover",
+    "width": 1600,
+    "height": 1600,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "product-card",
+      "edition-hero",
+      "audio-player-cover"
+    ],
+    "notes": "Cover artwork for Ramayana English audiobook (1600x1600)."
+  },
+  {
+    "id": "cover-ramayana-hindi",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.30.26.jpeg",
+    "category": "story-cover",
+    "width": 1600,
+    "height": 1600,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "product-card",
+      "edition-hero",
+      "audio-player-cover"
+    ],
+    "notes": "Cover artwork for Ramayana Hindi audiobook (1600x1600)."
+  },
+  {
+    "id": "cover-ramayana-telugu",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.56.jpeg",
+    "category": "story-cover",
+    "width": 1600,
+    "height": 1600,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "product-card",
+      "edition-hero",
+      "audio-player-cover"
+    ],
+    "notes": "Cover artwork for Ramayana Telugu audiobook (1600x1600)."
+  },
+  {
+    "id": "cover-indian-independence-english",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.30.jpeg",
+    "category": "story-cover",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "product-card",
+      "edition-hero",
+      "audio-player-cover"
+    ],
+    "notes": "Cover artwork for Indian Independence English audiobook (1080x1080)."
+  },
+  {
+    "id": "cover-indian-independence-hindi",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.33.jpeg",
+    "category": "story-cover",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "product-card",
+      "edition-hero",
+      "audio-player-cover"
+    ],
+    "notes": "Cover artwork for Indian Independence Hindi audiobook (1080x1080)."
+  },
+  {
+    "id": "cover-taathamma-kathalu",
+    "path": "source-archive/products/SamthaluClosingCover-scaled.jpg",
+    "category": "story-cover",
+    "width": 2560,
+    "height": 2560,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "product-card",
+      "story-hero",
+      "audio-player-cover"
+    ],
+    "notes": "High resolution 2560x2560 cover artwork for Taathamma Kathalu."
+  },
+  {
+    "id": "puppet-sita-carving",
+    "path": "source-archive/images/Close-up-carving-Sitas-head.jpg",
+    "category": "puppet-character",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "about-page",
+      "craftsmanship-section",
+      "performance-gallery"
+    ],
+    "notes": "Close-up photograph of handcrafted wooden Sita puppet head being carved. Authentic craft behind StoryHour shows."
+  },
+  {
+    "id": "puppet-hanuman-stage",
+    "path": "source-archive/images/Hanuman-2-1-scaled.jpg",
+    "category": "puppet-character",
+    "width": 2560,
+    "height": 1707,
+    "aspectRatio": 1.5,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-hero",
+      "gallery-feature",
+      "character-spotlight"
+    ],
+    "notes": "Hanuman puppet in live performance setting (2560x1707). High resolution master."
+  },
+  {
+    "id": "puppet-character-surpanakha",
+    "path": "source-archive/images/bad-girl-scaled.jpg",
+    "category": "puppet-character",
+    "width": 2560,
+    "height": 1707,
+    "aspectRatio": 1.5,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery",
+      "character-cards"
+    ],
+    "notes": "Stage puppet character representation from Ramayana production (2560x1707)."
+  },
+  {
+    "id": "puppet-character-portrait-01",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.58-1.jpeg",
+    "category": "puppet-character",
+    "width": 1053,
+    "height": 899,
+    "aspectRatio": 1.171,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery",
+      "character-cards"
+    ],
+    "notes": "Puppet character figure photograph from StoryHour collection."
+  },
+  {
+    "id": "puppet-character-portrait-02",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.30.26-1-1.jpeg",
+    "category": "puppet-character",
+    "width": 1440,
+    "height": 1440,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery",
+      "character-cards"
+    ],
+    "notes": "Puppet figure on white/neutral background."
+  },
+  {
+    "id": "puppet-stage-banner",
+    "path": "source-archive/images/thumbnails-english-main.jpg",
+    "category": "puppet-stage",
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.778,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-hero-banner",
+      "trailer-backdrop"
+    ],
+    "notes": "High resolution 1920x1080 master banner of the Ramayana Puppet Show stage production."
+  },
+  {
+    "id": "puppet-stage-setup-01",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.19-1.jpeg",
+    "category": "puppet-stage",
+    "width": 1600,
+    "height": 1151,
+    "aspectRatio": 1.39,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery",
+      "stage-overview"
+    ],
+    "notes": "Puppet show stage and miniature lighting setup (1600x1151)."
+  },
+  {
+    "id": "puppet-stage-setup-02",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.51.jpeg",
+    "category": "puppet-stage",
+    "width": 1280,
+    "height": 1214,
+    "aspectRatio": 1.054,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery"
+    ],
+    "notes": "Detailed view of the stage backdrop and puppets."
+  },
+  {
+    "id": "perf-grand-finale",
+    "path": "source-archive/images/Grand-Finale-5-1-scaled.jpg",
+    "category": "live-performance",
+    "width": 2560,
+    "height": 1707,
+    "aspectRatio": 1.5,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "homepage-feature",
+      "performance-gallery",
+      "about-page"
+    ],
+    "notes": "Ensemble performance grand finale on stage (2560x1707). High resolution master."
+  },
+  {
+    "id": "perf-stage-portrait",
+    "path": "source-archive/images/RAZ_8013-1-scaled.jpg",
+    "category": "live-performance",
+    "width": 1707,
+    "height": 2560,
+    "aspectRatio": 0.667,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery",
+      "storyteller-feature"
+    ],
+    "notes": "Professional stage lighting and performance portrait (1707x2560 vertical)."
+  },
+  {
+    "id": "perf-stage-action",
+    "path": "source-archive/images/RAZ_8127-1-scaled.jpg",
+    "category": "live-performance",
+    "width": 2560,
+    "height": 1707,
+    "aspectRatio": 1.5,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "homepage-banner",
+      "performance-gallery"
+    ],
+    "notes": "Dramatic stage performance action shot with atmospheric lighting (2560x1707)."
+  },
+  {
+    "id": "perf-live-scene-01",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.52-scaled.jpeg",
+    "category": "live-performance",
+    "width": 2560,
+    "height": 1706,
+    "aspectRatio": 1.501,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery"
+    ],
+    "notes": "Live puppet show in progress during community event (2560x1706)."
+  },
+  {
+    "id": "perf-live-scene-02",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.29.08-1-scaled.jpeg",
+    "category": "live-performance",
+    "width": 2560,
+    "height": 1706,
+    "aspectRatio": 1.501,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery"
+    ],
+    "notes": "Audience and stage view from live show (2560x1706)."
+  },
+  {
+    "id": "perf-live-scene-03",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.29.13-scaled.jpeg",
+    "category": "live-performance",
+    "width": 2560,
+    "height": 1706,
+    "aspectRatio": 1.501,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "performance-gallery"
+    ],
+    "notes": "Puppeteer interaction during performance (2560x1706)."
+  },
+  {
+    "id": "event-lighting-lamp",
+    "path": "source-archive/images/Lighting-The-Lamp-3-1-scaled.jpg",
+    "category": "event",
+    "width": 2560,
+    "height": 1707,
+    "aspectRatio": 1.5,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "cultural-heritage-section",
+      "about-page",
+      "event-gallery"
+    ],
+    "notes": "Traditional Indian lamp lighting (Diya) ceremony at cultural opening (2560x1707)."
+  },
+  {
+    "id": "event-spanish-school-london",
+    "path": "source-archive/images/SpanishSchool-London-1.jpeg",
+    "category": "event",
+    "width": 1440,
+    "height": 1440,
+    "aspectRatio": 1.0,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "community-reach-section",
+      "venue-showcase"
+    ],
+    "notes": "StoryHour live session at the Spanish School London venue (1440x1440)."
+  },
+  {
+    "id": "event-kv-uppal-venue",
+    "path": "source-archive/images/KV-Uppal-1.jpeg",
+    "category": "event",
+    "width": 1280,
+    "height": 960,
+    "aspectRatio": 1.333,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "community-reach-section",
+      "educational-tours"
+    ],
+    "notes": "StoryHour cultural performance at Kendriya Vidyalaya Uppal, Hyderabad (1280x960)."
+  },
+  {
+    "id": "event-2026-02-09-scene-01",
+    "path": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.16.40.jpeg",
+    "category": "event",
+    "width": 2048,
+    "height": 1545,
+    "aspectRatio": 1.326,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "event-gallery",
+      "news-updates"
+    ],
+    "notes": "Recent event session photograph (2048x1545)."
+  },
+  {
+    "id": "event-2026-02-09-scene-02",
+    "path": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.25.30.jpeg",
+    "category": "event",
+    "width": 768,
+    "height": 1024,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "event-gallery"
+    ],
+    "notes": "Event session vertical photo (768x1024)."
+  },
+  {
+    "id": "event-2026-02-09-scene-03",
+    "path": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.45.28.jpeg",
+    "category": "event",
+    "width": 1998,
+    "height": 1706,
+    "aspectRatio": 1.171,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "event-gallery"
+    ],
+    "notes": "Event audience and activity scene (1998x1706)."
+  },
+  {
+    "id": "event-2026-02-09-scene-04",
+    "path": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.46.46.jpeg",
+    "category": "event",
+    "width": 1080,
+    "height": 1440,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "event-gallery"
+    ],
+    "notes": "Event attendee interactive moment (1080x1440)."
+  },
+  {
+    "id": "people-aditya-anil-ranjith",
+    "path": "source-archive/images/Aditya-Anil-Ranjith.jpeg",
+    "category": "people",
+    "width": 1152,
+    "height": 1250,
+    "aspectRatio": 0.922,
+    "sourceAuthenticity": "likely-storyhour",
+    "recommendedUses": [
+      "community-spotlight"
+    ],
+    "notes": "Participants/collaborators from StoryHour events (1152x1250). Real names/roles require owner confirmation."
+  },
+  {
+    "id": "people-ayur-aarush",
+    "path": "source-archive/images/Ayur-Aarush.jpeg",
+    "category": "people",
+    "width": 1517,
+    "height": 1600,
+    "aspectRatio": 0.948,
+    "sourceAuthenticity": "likely-storyhour",
+    "recommendedUses": [
+      "audience-stories"
+    ],
+    "notes": "Young participants from StoryHour community (1517x1600)."
+  },
+  {
+    "id": "hist-gandhi-prayers-students",
+    "path": "source-archive/images/Gandhi-Prayers-STudents-1-scaled.jpg",
+    "category": "historical-story-art",
+    "width": 2560,
+    "height": 1707,
+    "aspectRatio": 1.5,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence",
+      "educational-context"
+    ],
+    "notes": "Gandhi prayer session presentation / students historical education (2560x1707)."
+  },
+  {
+    "id": "hist-archive-photo-01",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.17.jpeg",
+    "category": "historical-story-art",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Historical independence movement archival image (960x1280)."
+  },
+  {
+    "id": "hist-archive-photo-02",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.18-1-1.jpeg",
+    "category": "historical-story-art",
+    "width": 768,
+    "height": 1024,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Freedom struggle archival document/photo (768x1024)."
+  },
+  {
+    "id": "hist-archive-photo-03",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.18-2.jpeg",
+    "category": "historical-story-art",
+    "width": 768,
+    "height": 1024,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Historical photograph from independence struggle (768x1024)."
+  },
+  {
+    "id": "hist-archive-photo-05",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.21-1.jpeg",
+    "category": "historical-story-art",
+    "width": 768,
+    "height": 1024,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Archival scene (768x1024)."
+  },
+  {
+    "id": "hist-archive-photo-06",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.24-1-1.jpeg",
+    "category": "historical-story-art",
+    "width": 768,
+    "height": 1024,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Archival portrait / document (768x1024)."
+  },
+  {
+    "id": "hist-archive-photo-07",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.24-2.jpeg",
+    "category": "historical-story-art",
+    "width": 1080,
+    "height": 1274,
+    "aspectRatio": 0.848,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Historical archive photograph (1080x1274)."
+  },
+  {
+    "id": "hist-archive-photo-08",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.27-1.jpeg",
+    "category": "historical-story-art",
+    "width": 968,
+    "height": 1293,
+    "aspectRatio": 0.749,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Historical archive photograph (968x1293)."
+  },
+  {
+    "id": "hist-archive-photo-09",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.28-1.jpeg",
+    "category": "historical-story-art",
+    "width": 1184,
+    "height": 1600,
+    "aspectRatio": 0.74,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Historical archive photograph (1184x1600)."
+  },
+  {
+    "id": "hist-archive-photo-10",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.29-1.jpeg",
+    "category": "historical-story-art",
+    "width": 768,
+    "height": 1024,
+    "aspectRatio": 0.75,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Historical archive photograph (768x1024)."
+  },
+  {
+    "id": "hist-archive-photo-11",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.31.jpeg",
+    "category": "historical-story-art",
+    "width": 1080,
+    "height": 602,
+    "aspectRatio": 1.794,
+    "sourceAuthenticity": "verified-storyhour",
+    "recommendedUses": [
+      "story-gallery-independence"
+    ],
+    "notes": "Historical narrative archival image (1080x602)."
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "gallery-001",
+    "path": "source-archive/images/RAZ_8127-scaled.jpg",
+    "category": "event-photography",
+    "description": "Event photography — performance setting",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-002",
+    "path": "source-archive/images/RAZ_8013-scaled.jpg",
+    "category": "event-photography",
+    "description": "Event photography — portrait/performance",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-003",
+    "path": "source-archive/images/Grand-Finale-5-scaled.jpg",
+    "category": "event-photography",
+    "description": "Grand Finale — group performance shot",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-004",
+    "path": "source-archive/images/Hanuman-2-scaled.jpg",
+    "category": "performance-photography",
+    "description": "Puppet performance — Hanuman character",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-005",
+    "path": "source-archive/images/Lighting-The-Lamp-3-scaled.jpg",
+    "category": "event-photography",
+    "description": "Cultural event — lamp lighting ceremony",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-006",
+    "path": "source-archive/images/Gandhi-Prayers-STudents-scaled.jpg",
+    "category": "event-photography",
+    "description": "Students / prayer scene — historical storytelling event",
+    "storyAssoc": "indian-independence"
+  },
+  {
+    "id": "gallery-007",
+    "path": "source-archive/images/SpanishSchool-London-1.jpeg",
+    "category": "venue-photography",
+    "description": "School performance — London venue",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-008",
+    "path": "source-archive/images/KV-Uppal.jpeg",
+    "category": "event-photography",
+    "description": "KV Uppal venue — event/cultural setting",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-009",
+    "path": "source-archive/images/Aditya-Anil-Ranjith.jpeg",
+    "category": "people-photography",
+    "description": "Group photo — persons associated with StoryHour. Names unverified.",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-010",
+    "path": "source-archive/images/Ayur-Aarush.jpeg",
+    "category": "people-photography",
+    "description": "Two persons — likely audience/participants. Names unverified.",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-011",
+    "path": "source-archive/images/bad-girl-scaled.jpg",
+    "category": "performance-photography",
+    "description": "Performance photography — character/scene",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-012",
+    "path": "source-archive/images/Close-up-carving-Sitas-head.jpg",
+    "category": "puppet-craft",
+    "description": "Close-up of handcrafted Sita puppet head",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-013",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.51.jpeg",
+    "category": "performance-photography",
+    "description": "Performance scene",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-014",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.29.13-scaled.jpeg",
+    "category": "performance-photography",
+    "description": "Performance scene",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-015",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.29.08-scaled.jpeg",
+    "category": "performance-photography",
+    "description": "Performance scene",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-016",
+    "path": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.52-scaled.jpeg",
+    "category": "performance-photography",
+    "description": "Performance scene",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-017",
+    "path": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.16.40.jpeg",
+    "category": "event-photography",
+    "description": "Event photo — February 2026",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-018",
+    "path": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.25.30.jpeg",
+    "category": "event-photography",
+    "description": "Event photo — February 2026",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-019",
+    "path": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.45.28.jpeg",
+    "category": "event-photography",
+    "description": "Event photo — February 2026",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-020",
+    "path": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.46.46.jpeg",
+    "category": "event-photography",
+    "description": "Event photo — February 2026",
+    "storyAssoc": null
+  },
+  {
+    "id": "gallery-021",
+    "path": "source-archive/images/thumbnails-english-main.jpg",
+    "category": "product-artwork",
+    "description": "English audiobook / puppet show thumbnail cover artwork",
+    "storyAssoc": "ramayana"
+  },
+  {
+    "id": "gallery-022",
+    "path": "source-archive/products/SamthaluClosingCover-scaled.jpg",
+    "category": "product-artwork",
+    "description": "Taathamma Kathalu cover artwork",
+    "storyAssoc": "taathamma-kathalu"
+  }
+]

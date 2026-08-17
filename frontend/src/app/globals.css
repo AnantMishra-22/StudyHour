@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F7F2E8;
+  --color-surface: #FCFAF5;
+  --color-foreground: #211E1A;
+  --color-vermilion: #9E3028;
+  --color-vermilion-dark: #70201B;
+  --color-indigo: #29344D;
+  --color-gold: #B38A47;
+  --color-sand: #E8DDCC;
+  --color-muted: #756F67;
+  --color-border: #D9D0C4;
+
+  --font-serif: var(--font-playfair), "Georgia", serif;
+  --font-sans: var(--font-inter), "Helvetica Neue", "Arial", sans-serif;
+  --font-hindi: "Noto Sans Devanagari", sans-serif;
+  --font-telugu: "Noto Sans Telugu", sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+}
+
+:root {
+  /* No dark mode for this editorial design unless specified */
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Scale using clamp */
+.text-display {
+  font-family: var(--font-serif);
+  font-size: clamp(3.5rem, 5vw + 1rem, 5.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.text-h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 4vw + 1rem, 4.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.text-h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3vw + 0.5rem, 3.25rem);
+  line-height: 1.2;
+}
+
+.text-h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2vw + 0.5rem, 2.25rem);
+  line-height: 1.25;
+}
+
+.text-large {
+  font-size: clamp(1.125rem, 1vw + 0.75rem, 1.25rem);
+  line-height: 1.6;
+}
+
+.text-body {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.text-small {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.text-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}

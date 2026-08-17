@@ -1,0 +1,38 @@
+[
+  {
+    "id": "person-placeholder-01",
+    "name": null,
+    "namePlaceholderSource": "Name Lastname",
+    "role": "Storyteller & Founder",
+    "biography": null,
+    "image": null,
+    "flag": "PLACEHOLDER — real name and biography required from owner. Source page showed 'Name Lastname' template text."
+  },
+  {
+    "id": "person-placeholder-02",
+    "name": null,
+    "namePlaceholderSource": "Name Lastname",
+    "role": "Narrators & Voices",
+    "biography": null,
+    "image": null,
+    "flag": "PLACEHOLDER — real name and biography required from owner. Source page showed 'Name Lastname' template text."
+  },
+  {
+    "id": "person-placeholder-03",
+    "name": null,
+    "namePlaceholderSource": "Name Lastname",
+    "role": "Writers & Researchers",
+    "biography": null,
+    "image": null,
+    "flag": "PLACEHOLDER — real name and biography required from owner. Source page showed 'Name Lastname' template text."
+  },
+  {
+    "id": "person-placeholder-04",
+    "name": null,
+    "namePlaceholderSource": "Name Lastname",
+    "role": "Music & Sound Design",
+    "biography": null,
+    "image": null,
+    "flag": "PLACEHOLDER — real name and biography required from owner. Source page showed 'Name Lastname' template text."
+  }
+]

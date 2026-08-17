@@ -1,0 +1,226 @@
+{
+  "_schema": "storyhour-site-v1",
+  "_generatedAt": "2026-08-17T09:58:33.557808+00:00",
+  "_retrievedAt": "2026-08-17",
+  "brand": {
+    "name": "StoryHourGlobal",
+    "domain": "storyhour.co.uk",
+    "email": "info@storyhourglobal.com",
+    "tagline": "Stories That Live Beyond Time",
+    "description": "Bringing Indian mythology, culture, and history to life through soulful audiobooks, skits, and puppet storytelling — crafted for children and adults across generations."
+  },
+  "storySlugs": [
+    "ramayana",
+    "indian-independence",
+    "taathamma-kathalu"
+  ],
+  "performanceSlugs": [
+    "ramayana-puppet-show"
+  ],
+  "trailerCount": 11,
+  "pageClassifications": [
+    {
+      "pageTitle": "StoryHourGlobal",
+      "url": "https://storyhour.co.uk/",
+      "slug": "home",
+      "wordpressId": 127,
+      "classification": "core-content",
+      "note": null
+    },
+    {
+      "pageTitle": "About – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/about/",
+      "slug": "about",
+      "wordpressId": 128,
+      "classification": "core-content",
+      "note": null
+    },
+    {
+      "pageTitle": "Building a Loyal Blog Audience: Strategies for Engagement and Growth – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/building-a-loyal-blog-audience-strategies-for-engagement-and-growth/",
+      "slug": "building-a-loyal-blog-audience-strategies-for-engagement-and-growth",
+      "wordpressId": null,
+      "classification": "legacy-template",
+      "note": "Legacy WordPress/theme demo content — do not migrate"
+    },
+    {
+      "pageTitle": "Cart – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/cart/",
+      "slug": "cart",
+      "wordpressId": 67,
+      "classification": "commerce-system",
+      "note": null
+    },
+    {
+      "pageTitle": "Cart – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/checkout/",
+      "slug": "checkout",
+      "wordpressId": 68,
+      "classification": "commerce-system",
+      "note": null
+    },
+    {
+      "pageTitle": "Contact – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/contact/",
+      "slug": "contact",
+      "wordpressId": 129,
+      "classification": "core-content",
+      "note": null
+    },
+    {
+      "pageTitle": "Crafting the Perfect Blog Structure: A Guide for Effective Blogging – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/crafting-the-perfect-blog-structure-a-guide-for-effective-blogging/",
+      "slug": "crafting-the-perfect-blog-structure-a-guide-for-effective-blogging",
+      "wordpressId": null,
+      "classification": "legacy-template",
+      "note": "Legacy WordPress/theme demo content — do not migrate"
+    },
+    {
+      "pageTitle": "Effective Blog Promotion: Strategies to Increase Your Reach – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/effective-blog-promotion-strategies-to-increase-your-reach/",
+      "slug": "effective-blog-promotion-strategies-to-increase-your-reach",
+      "wordpressId": null,
+      "classification": "legacy-template",
+      "note": "Legacy WordPress/theme demo content — do not migrate"
+    },
+    {
+      "pageTitle": "Hello world! – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/hello-world/",
+      "slug": "hello-world",
+      "wordpressId": null,
+      "classification": "legacy-template",
+      "note": "Legacy WordPress/theme demo content — do not migrate"
+    },
+    {
+      "pageTitle": "Maximizing Your Blog’s Reach: SEO Tips for Bloggers – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/maximizing-your-blogs-reach-seo-tips-for-bloggers/",
+      "slug": "maximizing-your-blogs-reach-seo-tips-for-bloggers",
+      "wordpressId": null,
+      "classification": "legacy-template",
+      "note": "Legacy WordPress/theme demo content — do not migrate"
+    },
+    {
+      "pageTitle": "My account – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/my-account/",
+      "slug": "my-account",
+      "wordpressId": 69,
+      "classification": "commerce-system",
+      "note": null
+    },
+    {
+      "pageTitle": "Never Run Out of Ideas: Top Tips for Generating Fresh Blog Topics – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/never-run-out-of-ideas-top-tips-for-generating-fresh-blog-topics/",
+      "slug": "never-run-out-of-ideas-top-tips-for-generating-fresh-blog-topics",
+      "wordpressId": null,
+      "classification": "legacy-template",
+      "note": "Legacy WordPress/theme demo content — do not migrate"
+    },
+    {
+      "pageTitle": "Shop – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/shop/",
+      "slug": "shop",
+      "wordpressId": 66,
+      "classification": "core-content",
+      "note": null
+    },
+    {
+      "pageTitle": "The Essentials of Blogging: Tips and Strategies for Success – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/the-essentials-of-blogging-tips-and-strategies-for-success/",
+      "slug": "the-essentials-of-blogging-tips-and-strategies-for-success",
+      "wordpressId": null,
+      "classification": "legacy-template",
+      "note": "Legacy WordPress/theme demo content — do not migrate"
+    },
+    {
+      "pageTitle": "Trailers – StoryHourGlobal",
+      "url": "https://storyhour.co.uk/trailers/",
+      "slug": "trailers",
+      "wordpressId": 130,
+      "classification": "core-content",
+      "note": null
+    }
+  ],
+  "contact": {
+    "email": "info@storyhourglobal.com",
+    "social": {
+      "instagram": {
+        "handle": "storyhourglobal",
+        "url": "https://www.instagram.com/storyhourglobal",
+        "sourceVerified": true
+      },
+      "youtube": {
+        "channelName": "StoryHour UK",
+        "url": "https://www.youtube.com/@StoryHourUK",
+        "sourceVerified": true
+      },
+      "facebook": {
+        "name": "Neelima Penumarthy",
+        "url": null,
+        "note": "Facebook name visible on contact page. Direct URL pending owner confirmation.",
+        "sourceVerified": false
+      }
+    },
+    "contactFormFields": [
+      "Your Name",
+      "Email Address",
+      "Subject",
+      "Message"
+    ],
+    "address": null,
+    "addressNote": "No physical address published on public site. Template placeholder address from theme was excluded as invalid.",
+    "locationReference": "United Kingdom & India"
+  },
+  "homepageContent": {
+    "url": "https://storyhour.co.uk/",
+    "h1Note": "TEMPORARY — 'A Better StoryHour Experience Is Coming Soon!' is current-site holding message. DO NOT use as brand messaging.",
+    "contentGroups": {
+      "brandProposition": {
+        "headline": "Stories That Live Beyond Time",
+        "body": "Bringing Indian mythology, culture, and history to life through soulful audiobooks, skits, and puppet storytelling — crafted for children and adults across generations."
+      },
+      "whyStoryHour": [
+        {
+          "heading": "Cultural Storytelling",
+          "body": "Authentic stories rooted in Indian mythology, history, and traditions, passed down through generations."
+        },
+        {
+          "heading": "For All Ages",
+          "body": "Thoughtfully narrated content designed for children, parents, adults, and educators alike."
+        },
+        {
+          "heading": "Audio-First Experience",
+          "body": "Listen anytime, anywhere — immersive storytelling through carefully crafted audio."
+        },
+        {
+          "heading": "Experienced Storyteller",
+          "body": "Performed and narrated stories through skits and puppet shows across India and the UK."
+        },
+        {
+          "heading": "Engaging & Expressive",
+          "body": "Stories brought to life with emotion, voice modulation, and performance-driven narration."
+        },
+        {
+          "heading": "Preserving Traditions",
+          "body": "A digital effort to preserve cultural stories and make them accessible worldwide."
+        }
+      ],
+      "featuredStories": [
+        "ramayana-hindi",
+        "ramayana-english",
+        "ramayana-telugu"
+      ],
+      "journeySection": {
+        "heading": "A Journey of Stories, Culture, and Performance",
+        "body": "StoryHourGlobal was born from a deep love for storytelling — [full text truncated in source; requires owner to supply complete version]",
+        "note": "INCOMPLETE — source body copy was truncated in crawl. Owner must supply complete journey text."
+      },
+      "ctas": [
+        "Explore Audiobooks",
+        "Shop Products",
+        "Listen & Download"
+      ]
+    }
+  },
+  "teamNote": "Team section contains placeholder data only — all real names and bios must be supplied by owner before publishing.",
+  "testimonialsNote": "One partial testimonial recovered. Full text and attribution must be confirmed by owner."
+}

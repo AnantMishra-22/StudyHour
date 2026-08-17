@@ -1,0 +1,497 @@
+[
+  {
+    "id": "brand-001",
+    "recommendedPath": "source-archive/brand/cropped-story-hour-logo.png",
+    "category": "brand",
+    "usedOn": [
+      "brand"
+    ],
+    "note": null
+  },
+  {
+    "id": "brand-002",
+    "recommendedPath": "source-archive/brand/cropped-tp-logo.png",
+    "category": "brand",
+    "usedOn": [
+      "all-pages"
+    ],
+    "note": null
+  },
+  {
+    "id": "brand-003",
+    "recommendedPath": "source-archive/brand/story-hour-logo-1.png",
+    "category": "brand",
+    "usedOn": [
+      "all-pages"
+    ],
+    "note": null
+  },
+  {
+    "id": "brand-004",
+    "recommendedPath": "source-archive/brand/story-hour-logo.png",
+    "category": "brand",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "brand-005",
+    "recommendedPath": "source-archive/brand/tp-logo.png",
+    "category": "brand",
+    "usedOn": [
+      "all-pages"
+    ],
+    "note": null
+  },
+  {
+    "id": "unknown-006",
+    "recommendedPath": "source-archive/images/235.jpeg",
+    "category": "unknown",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-007",
+    "recommendedPath": "source-archive/images/Aditya-Anil-Ranjith.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "home"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-008",
+    "recommendedPath": "source-archive/images/Ayur-Aarush.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "home"
+    ],
+    "note": null
+  },
+  {
+    "id": "perf-009",
+    "recommendedPath": "source-archive/images/Close-up-carving-Sitas-head.jpg",
+    "category": "performance-photography",
+    "usedOn": [
+      "about"
+    ],
+    "note": null
+  },
+  {
+    "id": "perf-010",
+    "recommendedPath": "source-archive/images/Gandhi-Prayers-STudents-1-scaled.jpg",
+    "category": "performance-photography",
+    "usedOn": [
+      "home"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-011",
+    "recommendedPath": "source-archive/images/Grand-Finale-5-1-scaled.jpg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-012",
+    "recommendedPath": "source-archive/images/Hanuman-2-1-scaled.jpg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-013",
+    "recommendedPath": "source-archive/images/KV-Uppal-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "home",
+      "about"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-014",
+    "recommendedPath": "source-archive/images/KV-Uppal.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "home",
+      "about"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-015",
+    "recommendedPath": "source-archive/images/Lighting-The-Lamp-3-1-scaled.jpg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-016",
+    "recommendedPath": "source-archive/images/RAZ_8013-1-scaled.jpg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "home",
+      "about"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-017",
+    "recommendedPath": "source-archive/images/RAZ_8127-1-scaled.jpg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "home",
+      "about"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-018",
+    "recommendedPath": "source-archive/images/SpanishSchool-London-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "home",
+      "about"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-019",
+    "recommendedPath": "source-archive/images/SpanishSchool-London.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "home",
+      "about"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-020",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.17.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/indian-independence/english",
+      "stories/indian-independence/hindi"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-021",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.18-1-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-022",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.18-2.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-023",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.19-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/ramayana"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-024",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.19-1-700x504.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-025",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.20-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-026",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.20.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-027",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.21-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-028",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.21.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-029",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.24-1-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-030",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.24-2.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-031",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.27-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-032",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.27.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-033",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.28-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-034",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.28.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-035",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.29-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-036",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.29.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-037",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.30.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/indian-independence/english"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-038",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.31.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-039",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.33.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/indian-independence/hindi",
+      "stories/indian-independence/english"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-040",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.51.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-041",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.52-scaled.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-042",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.53.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/ramayana/english"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-043",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.56.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/ramayana/telugu"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-044",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.58-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-045",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.58.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-046",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.29.08-1-scaled.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-047",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.29.13-scaled.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-048",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.30.26-1-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/ramayana/hindi"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-049",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.30.26-1.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/ramayana/hindi"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-050",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.30.26.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "stories/ramayana/hindi"
+    ],
+    "note": null
+  },
+  {
+    "id": "photo-051",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.16.40.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-052",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.25.30.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-053",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.45.28.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-054",
+    "recommendedPath": "source-archive/images/WhatsApp-Image-2026-02-09-at-11.46.46.jpeg",
+    "category": "performance-or-storyteller",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-055",
+    "recommendedPath": "source-archive/images/bad-girl-scaled.jpg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "about"
+    ],
+    "note": null
+  },
+  {
+    "id": "perf-057",
+    "recommendedPath": "source-archive/images/detailed-view-of-an-intricately-designed-wayang.jpeg",
+    "category": "performance-photography",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "photo-058",
+    "recommendedPath": "source-archive/images/thumbnails-english-main.jpg",
+    "category": "performance-or-storyteller",
+    "usedOn": [
+      "performance/ramayana-puppet-show",
+      "stories/indian-independence"
+    ],
+    "note": null
+  },
+  {
+    "id": "perf-059",
+    "recommendedPath": "source-archive/images/two-women-in-white-attire-engaging-in.jpeg",
+    "category": "performance-photography",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "perf-063",
+    "recommendedPath": "source-archive/performances/a-delightful-fox-hand-puppet-in-a-themed-puppet-show-setting-with-stars-and-stripes.-7356595-2048x1365.jpg",
+    "category": "performance-photography",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "perf-067",
+    "recommendedPath": "source-archive/performances/a-playful-close-up-of-a-puppet-theater.jpeg",
+    "category": "performance-photography",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "perf-068",
+    "recommendedPath": "source-archive/performances/a-puppeteer-skillfully-operates-a-puppet-with.jpeg",
+    "category": "performance-photography",
+    "usedOn": [],
+    "note": null
+  },
+  {
+    "id": "product-096",
+    "recommendedPath": "source-archive/products/SamthaluClosingCover-1-scaled.jpg",
+    "category": "product-artwork",
+    "usedOn": [
+      "stories/taathamma-kathalu"
+    ],
+    "note": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "storyId": "ramayana",
+    "editionId": "ramayana-english",
+    "language": "English",
+    "original": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.53.jpeg",
+    "width": 1600,
+    "height": 1600,
+    "aspectRatio": 1.0,
+    "format": "JPEG",
+    "sizeBytes": 576507,
+    "notes": "Highest resolution cover image for Ramayana English audiobook edition."
+  },
+  {
+    "storyId": "ramayana",
+    "editionId": "ramayana-hindi",
+    "language": "Hindi",
+    "original": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.30.26.jpeg",
+    "width": 1600,
+    "height": 1600,
+    "aspectRatio": 1.0,
+    "format": "JPEG",
+    "sizeBytes": 546541,
+    "notes": "Highest resolution cover image for Ramayana Hindi audiobook edition."
+  },
+  {
+    "storyId": "ramayana",
+    "editionId": "ramayana-telugu",
+    "language": "Telugu",
+    "original": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.28.56.jpeg",
+    "width": 1600,
+    "height": 1600,
+    "aspectRatio": 1.0,
+    "format": "JPEG",
+    "sizeBytes": 542882,
+    "notes": "Highest resolution cover image for Ramayana Telugu audiobook edition."
+  },
+  {
+    "storyId": "indian-independence",
+    "editionId": "indian-independence-english",
+    "language": "English",
+    "original": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.30.jpeg",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1.0,
+    "format": "JPEG",
+    "sizeBytes": 163455,
+    "notes": "Highest resolution cover image for Indian Independence English audiobook edition."
+  },
+  {
+    "storyId": "indian-independence",
+    "editionId": "indian-independence-hindi",
+    "language": "Hindi",
+    "original": "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.33.jpeg",
+    "width": 1080,
+    "height": 1080,
+    "aspectRatio": 1.0,
+    "format": "JPEG",
+    "sizeBytes": 312652,
+    "notes": "Highest resolution cover image for Indian Independence Hindi audiobook edition."
+  },
+  {
+    "storyId": "taathamma-kathalu",
+    "editionId": "taathamma-kathalu-telugu",
+    "language": "Telugu",
+    "original": "source-archive/products/SamthaluClosingCover-scaled.jpg",
+    "width": 2560,
+    "height": 2560,
+    "aspectRatio": 1.0,
+    "format": "JPEG",
+    "sizeBytes": 533649,
+    "notes": "Highest resolution 2560x2560 master cover image for Taathamma Kathalu Telugu audiobook."
+  }
+]

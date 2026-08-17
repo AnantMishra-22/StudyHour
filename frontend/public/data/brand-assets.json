@@ -1,0 +1,58 @@
+[
+  {
+    "id": "brand-logo-primary",
+    "label": "Primary Logo (tp-logo)",
+    "type": "primary-logo",
+    "format": "PNG",
+    "path": "source-archive/brand/tp-logo.png",
+    "sourceUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/tp-logo.png",
+    "width": 500,
+    "height": 500,
+    "sizeBytes": 293754,
+    "vectorLogoAvailable": false,
+    "note": "Primary circular StoryHour brand logo. Highest resolution public version. PNG format.",
+    "usedAs": "site-header-logo"
+  },
+  {
+    "id": "brand-logo-wordmark",
+    "label": "StoryHour Wordmark Logo Banner",
+    "type": "wordmark-logo",
+    "format": "PNG",
+    "path": "source-archive/brand/story-hour-logo-1.png",
+    "sourceUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/story-hour-logo-1.png",
+    "width": 1920,
+    "height": 1200,
+    "sizeBytes": 262582,
+    "vectorLogoAvailable": false,
+    "note": "Horizontal wordmark banner. Note: story-hour-logo.png has identical byte content.",
+    "usedAs": "footer-logo"
+  },
+  {
+    "id": "brand-icon-tp",
+    "label": "Cropped Primary Logo (Site Icon)",
+    "type": "favicon-crop",
+    "format": "PNG",
+    "path": "source-archive/brand/cropped-tp-logo.png",
+    "sourceUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/cropped-tp-logo.png",
+    "width": 512,
+    "height": 512,
+    "sizeBytes": 96021,
+    "vectorLogoAvailable": false,
+    "note": "512x512 square crop for favicon/browser tabs.",
+    "usedAs": "favicon"
+  },
+  {
+    "id": "brand-icon-wordmark",
+    "label": "Cropped Wordmark (Alternate Icon)",
+    "type": "alternate-icon",
+    "format": "PNG",
+    "path": "source-archive/brand/cropped-story-hour-logo.png",
+    "sourceUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/cropped-story-hour-logo.png",
+    "width": 512,
+    "height": 512,
+    "sizeBytes": 256636,
+    "vectorLogoAvailable": false,
+    "note": "512x512 alternate square icon.",
+    "usedAs": "site-icon-alt"
+  }
+]

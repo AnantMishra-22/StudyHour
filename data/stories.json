@@ -1,0 +1,291 @@
+[
+  {
+    "id": "ramayana",
+    "slug": "ramayana",
+    "title": "Ramayana",
+    "subtitle": "An Ancient Indian Epic",
+    "description": "The Ramayana is one of India's most revered epics, passed down through generations. Carefully written and narrated, each version captures the emotion, values, and cultural depth of the epic — perfect for families, students, and anyone seeking to experience Indian mythology through storytelling.",
+    "shortDescription": "A timeless Indian epic brought to life through immersive narration.",
+    "category": "Indian Mythology",
+    "themes": [
+      "devotion",
+      "duty",
+      "courage",
+      "righteousness",
+      "mythology"
+    ],
+    "audiences": [
+      "children",
+      "families",
+      "students",
+      "adults"
+    ],
+    "featured": true,
+    "editionIds": [
+      "ramayana-english",
+      "ramayana-hindi",
+      "ramayana-telugu"
+    ],
+    "relatedPerformanceIds": [
+      "ramayana-puppet-show"
+    ],
+    "source": {
+      "url": "https://storyhour.co.uk/",
+      "legacySlugs": [
+        "everest-series",
+        "kilimanjaro-set",
+        "rockies-line"
+      ],
+      "retrievedAt": "2026-08-17",
+      "notes": "Three separate WooCommerce products grouped into a single story entity per normalization spec."
+    },
+    "editions": [
+      {
+        "id": "ramayana-english",
+        "language": "English",
+        "languageCode": "en",
+        "format": "audiobook",
+        "title": "Ramayana — An Ancient Indian Epic (English Audiobook)",
+        "sourceDescription": "The Ramayana is one of India's most revered epics, passed down through generations. This English audiobook presents the story in a clear, engaging, and expressive narrative style, making it accessible to listeners of all ages. Carefully written and narrated, this version captures the emotion, values, and cultural depth of the epic — perfect for families, students, and anyone seeking to experience Indian mythology through storytelling.",
+        "normalizedDescription": null,
+        "price": {
+          "amount": 84.99,
+          "currency": "USD"
+        },
+        "cta": "Add to cart",
+        "productUrl": "https://storyhour.co.uk/product/everest-series/",
+        "source": {
+          "url": "https://storyhour.co.uk/product/everest-series/",
+          "legacySlug": "everest-series",
+          "wordpressId": 104,
+          "retrievedAt": "2026-08-17",
+          "priceSourceNote": "Price $84.99 verified from public product page. 'Free Shipping' string stripped from source."
+        },
+        "primaryImageUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.28.53.jpeg",
+        "galleryImageUrls": [
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.28.53.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.19-1.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.28.56.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.30.26.jpeg"
+        ]
+      },
+      {
+        "id": "ramayana-hindi",
+        "language": "Hindi",
+        "languageCode": "hi",
+        "format": "audiobook",
+        "title": "Ramayan — प्राचीन भारतीय महाकाव्य (Hindi Audiobook)",
+        "sourceDescription": "The Ramayan is one of the most important and revered epics of Indian culture, shaping values, traditions, and storytelling for generations. This Hindi audiobook presents the epic through expressive narration, making the story engaging, emotional, and easy to follow. Narrated with clarity and depth, this version captures the essence of devotion, duty, courage, and righteousness. It is ideal for Hindi-speaking listeners, families, students, and anyone who wishes to experience the Ramayana in its traditional linguistic form through a modern audio format.",
+        "normalizedDescription": null,
+        "price": {
+          "amount": 74.99,
+          "currency": "USD"
+        },
+        "cta": "Add to cart",
+        "productUrl": "https://storyhour.co.uk/product/kilimanjaro-set/",
+        "source": {
+          "url": "https://storyhour.co.uk/product/kilimanjaro-set/",
+          "legacySlug": "kilimanjaro-set",
+          "wordpressId": 100,
+          "retrievedAt": "2026-08-17",
+          "priceSourceNote": "Price $74.99 verified from public product page. 'Free Shipping' string stripped."
+        },
+        "primaryImageUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.30.26.jpeg",
+        "galleryImageUrls": [
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.30.26.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.19-1.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.28.56.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.28.53.jpeg"
+        ]
+      },
+      {
+        "id": "ramayana-telugu",
+        "language": "Telugu",
+        "languageCode": "te",
+        "format": "audiobook",
+        "title": "Ramayanam — An Ancient Indian Epic (Telugu Audiobook)",
+        "sourceDescription": "Ramayanam brings the ancient Indian epic to life through authentic Telugu narration. Rooted deeply in cultural tradition, this audiobook offers an immersive listening experience that connects language, emotion, and storytelling. Ideal for Telugu-speaking audiences, families, and cultural learners, this narration preserves the essence of the epic while making it accessible in a modern audio format.",
+        "normalizedDescription": null,
+        "price": {
+          "amount": 64.99,
+          "currency": "USD"
+        },
+        "cta": "Add to cart",
+        "productUrl": "https://storyhour.co.uk/product/rockies-line/",
+        "source": {
+          "url": "https://storyhour.co.uk/product/rockies-line/",
+          "legacySlug": "rockies-line",
+          "wordpressId": 102,
+          "retrievedAt": "2026-08-17",
+          "priceSourceNote": "Price $64.99 verified from public product page. 'Free Shipping' string stripped."
+        },
+        "primaryImageUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.28.56.jpeg",
+        "galleryImageUrls": [
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.28.56.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.19-1.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.30.26.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.28.53.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "indian-independence",
+    "slug": "indian-independence",
+    "title": "A Brief History of Indian Independence",
+    "subtitle": "From the Mughals to the Mahatma",
+    "description": "A Brief History of Indian Independence presents the long and complex story of India's freedom struggle in a way that is engaging, accessible, and easy to understand. Spanning from the Mughal era to Mahatma Gandhi, this audiobook explains how a small colonial power came to rule a vast subcontinent — and how India ultimately reclaimed its independence.",
+    "shortDescription": "A clear and engaging audio journey through India's path to freedom, told in simple language for all ages.",
+    "category": "Indian History",
+    "themes": [
+      "independence",
+      "freedom struggle",
+      "history",
+      "colonialism",
+      "Gandhi"
+    ],
+    "audiences": [
+      "children",
+      "families",
+      "students",
+      "adults"
+    ],
+    "featured": true,
+    "editionIds": [
+      "indian-independence-english",
+      "indian-independence-hindi"
+    ],
+    "relatedPerformanceIds": [],
+    "source": {
+      "url": "https://storyhour.co.uk/shop/",
+      "legacySlugs": [
+        "himalaya-range",
+        "alps-edition"
+      ],
+      "retrievedAt": "2026-08-17",
+      "notes": "Two separate WooCommerce products grouped into a single story entity."
+    },
+    "editions": [
+      {
+        "id": "indian-independence-english",
+        "language": "English",
+        "languageCode": "en",
+        "format": "audiobook",
+        "title": "A Brief History of Indian Independence — From the Mughals to the Mahatma (Audiobook)",
+        "sourceDescription": "A Brief History of Indian Independence presents the long and complex story of India's freedom struggle in a way that is engaging, accessible, and easy to understand. Spanning from the Mughal era to Mahatma Gandhi, this audiobook explains how a small colonial power came to rule a vast subcontinent — and how India ultimately reclaimed its independence. Written and narrated with clarity, the audiobook breaks down historical events, movements, and key figures into a compelling narrative suitable for children, students, families, and curious listeners of all ages.",
+        "normalizedDescription": null,
+        "price": {
+          "amount": 54.99,
+          "currency": "USD"
+        },
+        "cta": "Buy Now",
+        "productUrl": "https://storyhour.co.uk/product/himalaya-range/",
+        "source": {
+          "url": "https://storyhour.co.uk/product/himalaya-range/",
+          "legacySlug": "himalaya-range",
+          "wordpressId": 96,
+          "retrievedAt": "2026-08-17",
+          "priceSourceNote": "Price $54.99 verified from public product page. 'Free Shipping' string stripped."
+        },
+        "primaryImageUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.30.jpeg",
+        "galleryImageUrls": [
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.30.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.17.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/thumbnails-english-main.jpg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.33.jpeg"
+        ]
+      },
+      {
+        "id": "indian-independence-hindi",
+        "language": "Hindi",
+        "languageCode": "hi",
+        "format": "audiobook",
+        "title": "A Brief History of Indian Independence — From the Mughals to the Mahatma (Hindi Audiobook)",
+        "sourceDescription": "A Brief History of Indian Independence (Hindi Audiobook) presents the story of India's journey to freedom in simple and engaging Hindi narration. Covering events from the Mughal era to the leadership of Mahatma Gandhi, this audiobook explains how India came under colonial rule and how its people fought to regain independence. Designed to make history accessible, the narration breaks down complex events into a clear and relatable story. It is especially suitable for children, families, students, and listeners who prefer learning history through listening rather than reading.",
+        "normalizedDescription": null,
+        "price": {
+          "amount": 34.99,
+          "currency": "USD"
+        },
+        "cta": "Buy Now",
+        "productUrl": "https://storyhour.co.uk/product/alps-edition/",
+        "source": {
+          "url": "https://storyhour.co.uk/product/alps-edition/",
+          "legacySlug": "alps-edition",
+          "wordpressId": 97,
+          "retrievedAt": "2026-08-17",
+          "priceSourceNote": "Price $34.99 verified from public product page. 'Free Shipping' string stripped."
+        },
+        "primaryImageUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.33.jpeg",
+        "galleryImageUrls": [
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.33.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.17.jpeg",
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-19-at-17.23.30.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taathamma-kathalu",
+    "slug": "taathamma-kathalu",
+    "title": "Taathamma Kathalu",
+    "subtitle": null,
+    "description": "Taathamma Kathalu is a collection of short Telugu stories inspired by age-old proverbs (samethalu) that have been passed down through generations. Each story reflects everyday life, values, humor, and wisdom — told in a warm, grandmotherly storytelling style. These stories are designed to be engaging for children while remaining deeply relatable for adults, making them perfect for family listening.",
+    "shortDescription": "A heartwarming Telugu audiobook inspired by traditional proverbs (samethalu), narrated through simple, meaningful stories that connect generations.",
+    "category": "Telugu Folk Stories",
+    "themes": [
+      "folk wisdom",
+      "proverbs",
+      "samethalu",
+      "family",
+      "Telugu culture"
+    ],
+    "audiences": [
+      "children",
+      "families",
+      "Telugu-speaking audiences"
+    ],
+    "featured": false,
+    "editionIds": [
+      "taathamma-kathalu-telugu"
+    ],
+    "relatedPerformanceIds": [],
+    "source": {
+      "url": "https://storyhour.co.uk/product/taathamma-kathalu-telugu-audiobook/",
+      "legacySlugs": [
+        "taathamma-kathalu-telugu-audiobook"
+      ],
+      "wordpressId": 215,
+      "retrievedAt": "2026-08-17",
+      "notes": "Single product, single language edition."
+    },
+    "editions": [
+      {
+        "id": "taathamma-kathalu-telugu",
+        "language": "Telugu",
+        "languageCode": "te",
+        "format": "audiobook",
+        "title": "Taathamma Kathalu (Telugu Audiobook)",
+        "sourceDescription": "Taathamma Kathalu is a collection of short Telugu stories inspired by age-old proverbs (samethalu) that have been passed down through generations. Each story reflects everyday life, values, humor, and wisdom — told in a warm, grandmotherly storytelling style. These stories are designed to be engaging for children while remaining deeply relatable for adults, making them perfect for family listening. Through simple narratives and familiar situations, the audiobook brings traditional Telugu wisdom into a modern listening experience.",
+        "normalizedDescription": null,
+        "price": {
+          "amount": null,
+          "currency": null
+        },
+        "cta": "Add to cart",
+        "productUrl": "https://storyhour.co.uk/product/taathamma-kathalu-telugu-audiobook/",
+        "source": {
+          "url": "https://storyhour.co.uk/product/taathamma-kathalu-telugu-audiobook/",
+          "legacySlug": "taathamma-kathalu-telugu-audiobook",
+          "wordpressId": 215,
+          "retrievedAt": "2026-08-17",
+          "priceSourceNote": "Source page showed '& Free Shipping' with no numeric price. Price set to null per spec."
+        },
+        "primaryImageUrl": "https://storyhour.co.uk/wp-content/uploads/2026/01/SamthaluClosingCover.jpg",
+        "galleryImageUrls": [
+          "https://storyhour.co.uk/wp-content/uploads/2026/01/SamthaluClosingCover.jpg"
+        ]
+      }
+    ]
+  }
+]

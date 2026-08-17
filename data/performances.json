@@ -1,0 +1,55 @@
+[
+  {
+    "id": "ramayana-puppet-show",
+    "slug": "ramayana-puppet-show",
+    "title": "Ramayana — An Ancient Indian Epic (Puppet Show)",
+    "performanceType": "puppet-show",
+    "relatedStoryId": "ramayana",
+    "description": "Ramayana – An Ancient Indian Epic (Puppet Show) is a captivating cultural performance that brings India's greatest epic to life through handcrafted puppets, expressive narration, music, and dramatic storytelling. Designed for children and adults alike, this puppet show preserves the essence of traditional Indian performing arts while making the story accessible to modern audiences across cultures and languages.",
+    "availableLanguages": [
+      "English",
+      "Hindi",
+      "German",
+      "French",
+      "Italian",
+      "Gujarati",
+      "Spanish",
+      "British Sign Language"
+    ],
+    "occasions": [
+      "Diwali",
+      "cultural festivals",
+      "schools",
+      "cultural institutions"
+    ],
+    "mediaMention": {
+      "outlet": "BBC",
+      "year": 2019,
+      "note": "As profiled on BBC (2019). Verified from public product page description."
+    },
+    "bookingStatus": "enquiry-based",
+    "bookingNote": "No numeric price listed on public page. Booking/enquiry via contact form.",
+    "price": {
+      "amount": null,
+      "currency": null
+    },
+    "productUrl": "https://storyhour.co.uk/product/ramayana-an-ancient-indian-epic-puppet-show/",
+    "source": {
+      "url": "https://storyhour.co.uk/product/ramayana-an-ancient-indian-epic-puppet-show/",
+      "legacySlug": "ramayana-an-ancient-indian-epic-puppet-show",
+      "wordpressId": 218,
+      "retrievedAt": "2026-08-17",
+      "legacyLanguageSpellingNote": "Legacy source page listed 'Gujarathi'; normalized to standard 'Gujarati' for modern UI."
+    },
+    "gallery": [
+      "source-archive/images/thumbnails-english-main.jpg",
+      "source-archive/images/WhatsApp-Image-2026-01-19-at-17.23.19-1.jpeg",
+      "source-archive/images/Hanuman-2-1-scaled.jpg",
+      "source-archive/images/Grand-Finale-5-1-scaled.jpg",
+      "source-archive/images/Close-up-carving-Sitas-head.jpg",
+      "source-archive/images/bad-girl-scaled.jpg",
+      "source-archive/images/RAZ_8127-1-scaled.jpg",
+      "source-archive/images/RAZ_8013-1-scaled.jpg"
+    ]
+  }
+]
